@@ -1,0 +1,6 @@
+{
+  "name": "Digital Solutions",
+  "description": "Ideas Made Useful. Practical digital tools, curated products, and creative portfolio showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
